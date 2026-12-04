@@ -21,7 +21,13 @@ I'm currently focusing on **HTML5, CSS3, Bootstrap, Tailwind CSS, and JavaScript
 
 ## 🛠️ Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,vscode,git,github](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,vscode,git,github)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js" alt="HTML, CSS, Bootstrap, Tailwind CSS, JavaScript" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" />
+</p>
 
 - HTML5
 - CSS3
@@ -30,7 +36,6 @@ I'm currently focusing on **HTML5, CSS3, Bootstrap, Tailwind CSS, and JavaScript
 - JavaScript (Currently Learning)
 - Visual Studio Code
 - Git & GitHub
-
 ## 📂 Repository Contents
 
 | Topic             | Description                                         |
