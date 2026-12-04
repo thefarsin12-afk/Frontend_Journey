@@ -4,7 +4,7 @@ Welcome to my Frontend Development Journey!
 
 This repository documents my learning progress in frontend development through practical exercises, coding challenges, and mini-projects.
 
-I'm currently focusing on **HTML5, CSS3, and Bootstrap**, building a strong foundation in web page structure, styling, layouts, responsive design, and UI development.
+I'm currently focusing on **HTML5, CSS3, Bootstrap, Tailwind CSS, and JavaScript**, building a strong foundation in web page structure, styling, layouts, responsive design, and interactive web development.
 
 ## 🎯 Learning Goals
 
@@ -15,38 +15,44 @@ I'm currently focusing on **HTML5, CSS3, and Bootstrap**, building a strong foun
 - Improve typography, spacing, and alignment.
 - Build responsive web pages.
 - Learn Bootstrap components and utility classes.
+- Explore Tailwind CSS utility-first styling.
+- Learn JavaScript fundamentals and DOM manipulation.
 - Develop practical frontend projects.
 
 ## 🛠️ Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,vscode,git,github" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,vscode,git,github](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,vscode,git,github)" /> \</p>
 
 - HTML5
 - CSS3
 - Bootstrap 5
+- Tailwind CSS
+- JavaScript (Currently Learning)
 - Visual Studio Code
 - Git & GitHub
 
 ## 📂 Repository Contents
 
-| Topic | Description |
-|---|---|
-| HTML | Basic HTML structures and elements |
-| CSS | Styling and design practice |
-| CSS Grid | Grid-based layouts |
-| Flexbox | Flexible layouts and alignment |
-| Responsive Design | Creating responsive web pages |
-| Bootstrap | Bootstrap components, utilities, and layouts |
-| Mini Projects | Practical frontend exercises |
+| Topic             | Description                                         |
+| ----------------- | --------------------------------------------------- |
+| HTML              | Basic HTML structures and elements                  |
+| CSS               | Styling and design practice                         |
+| CSS Grid          | Grid-based layouts                                  |
+| Flexbox           | Flexible layouts and alignment                      |
+| Responsive Design | Creating responsive web pages                       |
+| Bootstrap         | Bootstrap components, utilities, and layouts        |
+| Tailwind CSS      | Utility-first CSS styling practice                  |
+| JavaScript        | Learning fundamentals and interactive functionality |
+| Mini Projects     | Practical frontend exercises                        |
 
 ## 💻 Projects
 
 ### Login Page
+
 A simple login page implemented using HTML, CSS, and Bootstrap.
 
 **Concepts Practised:**
+
 - HTML structure and form elements
 - CSS styling
 - Bootstrap classes and utilities
@@ -54,9 +60,11 @@ A simple login page implemented using HTML, CSS, and Bootstrap.
 - Responsive design concepts
 
 ### Resume Webpage
+
 A basic personal resume webpage developed using HTML and CSS.
 
 **Concepts Practised:**
+
 - HTML structure
 - CSS Grid
 - Flexbox
@@ -71,10 +79,12 @@ A basic personal resume webpage developed using HTML and CSS.
 - [x] CSS Grid Basics
 - [x] Flexbox Basics
 - [x] Responsive Design Basics
-- [x] Bootstrap Fundamentals (Currently Learning)
+- [x] Bootstrap Fundamentals
 - [ ] Advanced Bootstrap
+- [ ] Tailwind CSS
 - [ ] Advanced CSS
-- [ ] JavaScript Fundamentals
+- [ ] JavaScript Fundamentals (Currently Learning)
+- [ ] DOM Manipulation
 - [ ] React.js
 
 ## 🎯 Future Goals
