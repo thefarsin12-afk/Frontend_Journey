@@ -12,7 +12,7 @@
 
 6.display sum of square digits in a number
 
-7.display number prime numberor not prime number
+7.display number prime number or not prime number
 
 8.factorial
 
