@@ -157,31 +157,31 @@ var questionwWithdifficulty = assessments.filter(o=>o.question_count>=15 && o.di
 // q9: Category summary — total number of assessments and total attempts per category
 // var assessmentAttempt = {}
 
-// for(let c of assessments){
+for(let c of assessments){
 
-//     let category = c.category
+    let category = c.category
 
-//     let attempts = c.stats.attempts
+    let attempts = c.stats.attempts
 
-//     if (category in assessmentAttempt){
+    if (category in assessmentAttempt){
 
 
-//         assessmentAttempt[category].total_attempts +=attempts
-//         assessmentAttempt[category].total_assessment++
-//     }
+        assessmentAttempt[category].total_attempts +=attempts
+        assessmentAttempt[category].total_assessment++
+    }
 
-//     else{
+    else{
         
-//         assessmentAttempt[category]={
+        assessmentAttempt[category]={
             
-//               total_assessment : 1,
-//               total_attempts : attempts
+              total_assessment : 1,
+              total_attempts : attempts
 
-//         }
-//     }
-// }
+        }
+    }
+}
 // console.log(assessmentAttempt);
 
-
-
 // q10: Sort assessments by marks per question in descending order
+ assessments.sort((o1,o2)=>o2.duration_mins-o1.duration_mins)
+// console.log(assessments);
