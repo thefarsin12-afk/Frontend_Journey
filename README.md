@@ -37,18 +37,18 @@ I'm currently focusing on **HTML5, CSS3, Bootstrap, Tailwind CSS, and JavaScript
 - Visual Studio Code
 - Git & GitHub
 ## 📂 Repository Contents
-
-| Topic             | Description                                         |
-| ----------------- | --------------------------------------------------- |
-| HTML              | Basic HTML structures and elements                  |
-| CSS               | Styling and design practice                         |
-| CSS Grid          | Grid-based layouts                                  |
-| Flexbox           | Flexible layouts and alignment                      |
-| Responsive Design | Creating responsive web pages                       |
-| Bootstrap         | Bootstrap components, utilities, and layouts        |
-| Tailwind CSS      | Utility-first CSS styling practice                  |
-| JavaScript        | Learning fundamentals and interactive functionality |
-| Mini Projects     | Practical frontend exercises                        |
+| Topic             | Description                                          |
+| ----------------- | ---------------------------------------------------- |
+| HTML              | Basic HTML structures and elements                   |
+| CSS               | Styling and design practice                          |
+| CSS Grid          | Grid-based layouts                                   |
+| Flexbox           | Flexible layouts and alignment                       |
+| Responsive Design | Creating responsive web pages                        |
+| Bootstrap         | Bootstrap components, utilities, and layouts         |
+| Tailwind CSS      | Utility-first CSS styling practice                   |
+| JavaScript        | Fundamentals and interactive functionality           |
+| DOM Manipulation  | Accessing, modifying, and interacting with HTML elements |
+| Mini Projects     | Practical frontend exercises                         |
 
 ## 💻 Projects
 
@@ -85,11 +85,9 @@ A basic personal resume webpage developed using HTML and CSS.
 - [x] Flexbox Basics
 - [x] Responsive Design Basics
 - [x] Bootstrap Fundamentals
-- [ ] Advanced Bootstrap
-- [ ] Tailwind CSS
-- [ ] Advanced CSS
-- [ ] JavaScript Fundamentals (Currently Learning)
-- [ ] DOM Manipulation
+- [x] Tailwind CSS
+- [x] JavaScript Fundamentals
+- [ ] DOM Manipulation (Currently Learning)
 - [ ] React.js
 
 ## 🎯 Future Goals
