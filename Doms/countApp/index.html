@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+</head>
+
+<body class="vh-100 d-flex justify-content-center align-items-center">
+
+
+    <div class="w-50 border border-3 rounded p-5">
+
+        <div class="row mb-4">
+            <div class="col-4"></div>
+            <div class="col-4 bg-primary-subtle p-4 rounded" id="screen">
+                0
+            </div>
+            <div class="col-4"></div>
+        </div>
+
+        <div class="row">
+            <div class="col-4">
+                <Button class="btn btn-primary form-control" onclick="handleIncrement()">+</Button>
+            </div>
+            <div class="col-4">
+                <button class="btn btn-warning form-control" onclick="handleReset()">Reset</button>
+            </div>
+            <div class="col-4">
+                <button class="btn btn-info form-control" onclick="handleDecrement()">-</button>
+            </div>
+        </div>
+
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
