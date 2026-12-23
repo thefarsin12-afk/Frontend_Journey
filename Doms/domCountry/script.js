@@ -1561,7 +1561,7 @@ var countries=[
   }
 ]
 
-function DisplayCountry(){
+function DisplayCountry(countries){
 
     let htmltag = ``
 
@@ -1594,7 +1594,7 @@ function DisplayCountry(){
     }
     document.querySelector("#root").innerHTML=htmltag
 }
-DisplayCountry()
+DisplayCountry(countries)
 
 function allregion(){
 
@@ -1605,7 +1605,7 @@ function allregion(){
   for(let r of allregion){
 
     htmltag+= `
-      <button class="btn btn-outline-secondary rounded-pill px-4">${r}</button>
+      <button onclick="filltercountryregion(event)" class="btn btn-outline-secondary rounded-pill px-4" value="${r}">${r}</button>
 
     `
   }
@@ -1614,3 +1614,12 @@ function allregion(){
 }
 
 allregion()  
+
+function filltercountryregion(event){
+
+  let region = event.target.value
+
+  let countryByregion = countries.filter(c=>c.region==region)
+
+  DisplayCountry(countryByregion)
+}

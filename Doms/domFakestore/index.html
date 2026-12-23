@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>fake-store</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --ink: #172433;
+            --mist: #eef1f4;
+            --cobalt: #2547d0;
+            --sun: #e8a100;
+        }
+
+        body {
+            background: var(--mist);
+            color: var(--ink);
+            font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+        }
+
+        h1 {
+            font-weight: 700;
+            font-size: clamp(2.2rem, 6vw, 4.5rem);
+            letter-spacing: -.03em;
+        }
+
+        .btn-check:checked+.btn {
+            background: var(--ink);
+            color: #fff;
+        }
+
+        .filter {
+            border: 1px solid var(--ink);
+            border-radius: 50rem;
+            color: var(--ink);
+        }
+
+        .btn-check:focus-visible+.filter {
+            outline: 3px solid var(--cobalt);
+            outline-offset: 2px;
+        }
+
+        .product {
+            background: #fff;
+            border-radius: 1rem;
+            overflow: hidden;
+        }
+
+        .product img {
+            height: 240px;
+            width: 100%;
+            object-fit: contain;
+            padding: 1.5rem;
+        }
+
+        .title {
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        .clamp {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        details[open] .clamp {
+            display: block;
+        }
+
+        summary {
+            list-style: none;
+            cursor: pointer;
+        }
+
+        summary::after {
+            content: "Read more";
+            color: var(--cobalt);
+            font-size: .85rem;
+        }
+
+        details[open] summary::after {
+            content: "Show less";
+        }
+
+        .stars {
+            --rate: 0;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, var(--sun) calc(var(--rate) * 20%), #cfd5dc 0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .btn-buy {
+            background: var(--cobalt);
+            color: #fff;
+        }
+
+        .btn-buy:hover,
+        .btn-buy:focus-visible {
+            background: var(--ink);
+            color: #fff;
+        }
+
+        /* CSS-only category filter */
+        body:has(#men:checked) .item:not([data-cat="men"]),
+        body:has(#women:checked) .item:not([data-cat="women"]),
+        body:has(#jewel:checked) .item:not([data-cat="jewel"]),
+        body:has(#tech:checked) .item:not([data-cat="tech"]) {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container py-5">
+        <header class="mb-4">
+            <h1>Everyday goods</h1>
+            <p class="lead">Bags, clothing, jewelry and tech, picked for daily use.</p>
+        </header>
+
+        <!--filter start-->
+        <div id="category" class="mb-3">
+            <button class="btn btn-outline-secondary rounded-pill px-4">All</button>
+
+        </div>
+        <!--filter end-->
+        <div id="root" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+            <!-- Product 1: copy this block to add more -->
+            <div class="col item" data-cat="men">
+                <article class="product h-100 d-flex flex-column" data-id="1">
+                    <img src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png"
+                        alt="Fjallraven Foldsack backpack">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <small class="text-secondary">Men’s clothing</small>
+                        <h2 class="title mt-1">Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops</h2>
+                        <details class="mb-2">
+                            <summary><span class="clamp">Your perfect pack for everyday use and walks in the forest.
+                                    Stash your laptop (up to 15 inches) in the padded sleeve.</span></summary>
+                        </details>
+                        <div class="mt-auto">
+                            <div role="img" aria-label="Rated 3.9 out of 5"><span class="stars"
+                                    style="--rate:3.9">★★★★★</span> <small>3.9 (120)</small></div>
+                            <div class="d-flex justify-content-between align-items-center mt-2"><span
+                                    class="price">$109.95</span><a href="#" class="btn btn-buy">Add to cart</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col item" data-cat="men">
+                <article class="product h-100 d-flex flex-column" data-id="2">
+                    <img src="https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png"
+                        alt="Men’s slim fit T-shirt">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <small class="text-secondary">Men’s clothing</small>
+                        <h2 class="title mt-1">Men’s Casual Premium Slim Fit T-Shirt</h2>
+                        <details class="mb-2">
+                            <summary><span class="clamp">Soft, breathable cotton with raglan sleeves and a three-button
+                                    placket. Easy to wear on its own or layered.</span></summary>
+                        </details>
+                        <div class="mt-auto">
+                            <div role="img" aria-label="Rated 4.1 out of 5"><span class="stars"
+                                    style="--rate:4.1">★★★★★</span> <small>4.1 (259)</small></div>
+                            <div class="d-flex justify-content-between align-items-center mt-2"><span
+                                    class="price">$22.30</span><a href="#" class="btn btn-buy">Add to cart</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col item" data-cat="men">
+                <article class="product h-100 d-flex flex-column" data-id="3">
+                    <img src="https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png" alt="Men’s cotton jacket">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <small class="text-secondary">Men’s clothing</small>
+                        <h2 class="title mt-1">Men’s Cotton Jacket</h2>
+                        <details class="mb-2">
+                            <summary><span class="clamp">A warm outer layer for spring, autumn and winter, suited to
+                                    hiking, travel or daily commutes.</span></summary>
+                        </details>
+                        <div class="mt-auto">
+                            <div role="img" aria-label="Rated 4.7 out of 5"><span class="stars"
+                                    style="--rate:4.7">★★★★★</span> <small>4.7 (500)</small></div>
+                            <div class="d-flex justify-content-between align-items-center mt-2"><span
+                                    class="price">$55.99</span><a href="#" class="btn btn-buy">Add to cart</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col item" data-cat="jewel">
+                <article class="product h-100 d-flex flex-column" data-id="4">
+                    <img src="https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png"
+                        alt="Gold and silver chain bracelet">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <small class="text-secondary">Jewelry</small>
+                        <h2 class="title mt-1">Gold and Silver Dragon Station Chain Bracelet</h2>
+                        <details class="mb-2">
+                            <summary><span class="clamp">A detailed chain bracelet inspired by the water dragon, made to
+                                    stand out as a gift or a keepsake.</span></summary>
+                        </details>
+                        <div class="mt-auto">
+                            <div role="img" aria-label="Rated 4.6 out of 5"><span class="stars"
+                                    style="--rate:4.6">★★★★★</span> <small>4.6 (400)</small></div>
+                            <div class="d-flex justify-content-between align-items-center mt-2"><span
+                                    class="price">$695.00</span><a href="#" class="btn btn-buy">Add to cart</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col item" data-cat="tech">
+                <article class="product h-100 d-flex flex-column" data-id="5">
+                    <img src="https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png"
+                        alt="Portable external hard drive">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <small class="text-secondary">Electronics</small>
+                        <h2 class="title mt-1">WD 2TB Elements Portable External Hard Drive</h2>
+                        <details class="mb-2">
+                            <summary><span class="clamp">Compact USB 3.0 storage for backups, photos and large files,
+                                    with fast transfers.</span></summary>
+                        </details>
+                        <div class="mt-auto">
+                            <div role="img" aria-label="Rated 3.3 out of 5"><span class="stars"
+                                    style="--rate:3.3">★★★★★</span> <small>3.3 (203)</small></div>
+                            <div class="d-flex justify-content-between align-items-center mt-2"><span
+                                    class="price">$64.00</span><a href="#" class="btn btn-buy">Add to cart</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col item" data-cat="women">
+                <article class="product h-100 d-flex flex-column" data-id="6">
+                    <img src="https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png"
+                        alt="Women’s 3-in-1 snowboard jacket">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <small class="text-secondary">Women’s clothing</small>
+                        <h2 class="title mt-1">Women’s 3-in-1 Snowboard Winter Jacket</h2>
+                        <details class="mb-2">
+                            <summary><span class="clamp">A removable fleece liner and weather-resistant shell that you
+                                    can wear together or separately.</span></summary>
+                        </details>
+                        <div class="mt-auto">
+                            <div role="img" aria-label="Rated 2.6 out of 5"><span class="stars"
+                                    style="--rate:2.6">★★★★★</span> <small>2.6 (235)</small></div>
+                            <div class="d-flex justify-content-between align-items-center mt-2"><span
+                                    class="price">$56.99</span><a href="#" class="btn btn-buy">Add to cart</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
