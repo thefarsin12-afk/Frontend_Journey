@@ -1,0 +1,4 @@
+###
+GET https://api.restcountries.com/countries/v5
+Accept: application/json
+Authorization: Bearer rc_live_53dda08154104ba0b1010a0c9bea9be8

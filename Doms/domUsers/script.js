@@ -1,16 +1,18 @@
-var users=[
-    {id:100,name:"vipin",title:"ui",loaction:"tcr",salary:567890},
-    {id:100,name:"jipin",title:"ui/ux",loaction:"tcr",salary:567890},
-    {id:100,name:"cipin",title:"backend",loaction:"tcr",salary:567890},
-    {id:100,name:"dipin",title:"devops",loaction:"tcr",salary:567890},
-    {id:100,name:"vijay",title:"devops",loaction:"tcr",salary:567890},
-    {id:100,name:"shyam",title:"ai",loaction:"tcr",salary:567890},
-    {id:100,name:"tom",title:"ai",loaction:"tcr",salary:567890},
-    {id:100,name:"tom",title:"ai",loaction:"tcr",salary:567890},
-    {id:100,name:"tom",title:"ai",loaction:"tcr",salary:567890},
-] 
+// var users=[
+//     {id:100,name:"vipin",title:"ui",loaction:"tcr",salary:567890},
+//     {id:100,name:"jipin",title:"ui/ux",loaction:"tcr",salary:567890},
+//     {id:100,name:"cipin",title:"backend",loaction:"tcr",salary:567890},
+//     {id:100,name:"dipin",title:"devops",loaction:"tcr",salary:567890},
+//     {id:100,name:"vijay",title:"devops",loaction:"tcr",salary:567890},
+//     {id:100,name:"shyam",title:"ai",loaction:"tcr",salary:567890},
+//     {id:100,name:"tom",title:"ai",loaction:"tcr",salary:567890},
+//     {id:100,name:"tom",title:"ai",loaction:"tcr",salary:567890},
+//     {id:100,name:"tom",title:"ai",loaction:"tcr",salary:567890},
+// ] 
 
-function populateusers(){
+fetch("https://jsonplaceholder.typicode.com/users").then(res=>res.json()).then(data=>populateusers(data))
+
+function populateusers(users){
 
     let htmldata = ``
     
@@ -18,16 +20,16 @@ function populateusers(){
 
         htmldata += `
         
-       <div class="col-4 p-3">
+       <div class="col-4 ">
 
                 <div class="card" style="width: 18rem;">
                     <div class="card-header">
                         ${user.name}
                     </div>
                     <ul class="list-group list-group-flush">
-                        <li class="list-group-item">${user.title}</li>
-                        <li class="list-group-item">${user.loaction}</li>
-                        <li class="list-group-item">${user.salary}</li>
+                        <li class="list-group-item">${user.email}</li>
+                        <li class="list-group-item">${user.phone}</li>
+                        <li class="list-group-item">${user.website}</li>
                     </ul>
                 </div>
 
@@ -39,4 +41,3 @@ function populateusers(){
     document.querySelector("#root").innerHTML=htmldata
 }
 
-populateusers()
