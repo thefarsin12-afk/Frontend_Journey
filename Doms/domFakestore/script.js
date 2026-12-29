@@ -1,4 +1,18 @@
-fetch("https://fakestoreapi.com/products").then(res=>res.json()).then(data=>populateproduct(data))
+// fetch("https://fakestoreapi.com/products").then(res=>res.json()).then(data=>populateproduct(data))
+
+async function getallproductsAPI(){
+
+    let response = await fetch("https://fakestoreapi.com/products")
+
+    let data = await response.json()
+
+    populateproduct(data)
+
+    populatecategory(data)
+}
+
+getallproductsAPI()
+
 
 function populateproduct(products){
 
@@ -36,9 +50,8 @@ function populateproduct(products){
 
 }
 
-populateproduct(products)
 
-function populatecategory(){
+function populatecategory(products){
 
     let allcategory = new Set(products.map(c=>c.category))
 
@@ -56,7 +69,6 @@ function populatecategory(){
     document.querySelector("#category").innerHTML=htmldata
 }
 
-populatecategory()
 
 function filterproduct(event){
 
