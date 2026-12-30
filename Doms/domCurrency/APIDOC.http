@@ -1,0 +1,6 @@
+#api for countries code
+
+###
+GET https://api.restcountries.com/currencies/v1/symbols
+Accept: application/json
+Authorization: Bearer rc_live_53dda08154104ba0b1010a0c9bea9be8
